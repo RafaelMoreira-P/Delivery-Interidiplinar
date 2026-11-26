@@ -1,0 +1,47 @@
+
+/* ============================================================
+   CARRINHO.CSS — Estilos exclusivos da página de sacola
+   ============================================================ */
+
+   main { padding: 48px 0 90px; animation: aparecer .28s ease both; }
+
+   /* Cabeçalho da página */
+   .cabecalho-pagina { margin: 4px 0 27px; }
+   .cabecalho-pagina h1 { margin: 8px 0 8px; font-family: "Playfair Display", serif; font-size: 43px; font-weight: 600; letter-spacing: -.035em; }
+   .cabecalho-pagina p { margin: 0; color: var(--texto-suave); font-size: 12px; }
+   
+   /* Layout carrinho */
+   .layout-carrinho { display: grid; grid-template-columns: 1fr 300px; align-items: start; gap: 20px; }
+   
+   /* Itens */
+   .itens-carrinho { display: grid; gap: 11px; }
+   .item-carrinho { padding: 13px; display: grid; grid-template-columns: 78px 1fr auto; align-items: center; gap: 13px; border: 1px solid var(--linha); border-radius: 12px; background: var(--superficie); }
+   .item-carrinho img { width: 78px; height: 70px; border-radius: 8px; object-fit: cover; }
+   .item-carrinho h3 { margin: 0 0 3px; font-family: "Playfair Display", serif; font-size: 14px; }
+   .item-carrinho p { margin: 0; color: var(--texto-suave); font-size: 9px; }
+   .controles-quantidade { display: inline-flex; align-items: center; gap: 11px; margin-top: 9px; }
+   .controles-quantidade button { width: 22px; height: 22px; border: 1px solid var(--linha); border-radius: 50%; background: transparent; color: var(--texto); font-size: 12px; }
+   .controles-quantidade span { font-size: 10px; font-weight: 700; }
+   .preco-item { align-self: start; padding-top: 4px; font-size: 11px; font-weight: 700; white-space: nowrap; }
+   
+   /* Resumo */
+   .resumo-carrinho { padding: 19px; border: 1px solid var(--linha); border-radius: 12px; background: var(--superficie); }
+   .resumo-carrinho h2 { margin: 0 0 17px; font-family: "Playfair Display", serif; font-size: 19px; }
+   .linha-resumo { margin: 10px 0; display: flex; justify-content: space-between; gap: 10px; color: var(--texto-suave); font-size: 10px; }
+   .linha-resumo.total { margin-top: 15px; padding-top: 14px; border-top: 1px solid var(--linha); color: var(--texto); font-size: 13px; font-weight: 700; }
+   .resumo-carrinho .botao-principal { width: 100%; margin-top: 13px; }
+   .aviso-frete { margin: 13px 0 0; color: var(--verde); font-size: 9px; text-align: center; }
+   
+   /* ============================================================
+      RESPONSIVO CARRINHO
+      ============================================================ */
+   @media (max-width: 680px) {
+     main { padding: 28px 0 55px; }
+     .cabecalho-pagina h1 { font-size: 36px; }
+     .layout-carrinho { grid-template-columns: 1fr; }
+     .item-carrinho { grid-template-columns: 64px 1fr auto; gap: 9px; padding: 10px; }
+     .item-carrinho img { width: 64px; height: 64px; }
+     .item-carrinho h3 { font-size: 12px; }
+     .preco-item { font-size: 10px; }
+   }
+   

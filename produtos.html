@@ -1,0 +1,175 @@
+
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="KAI Sushi — Cardápio completo com combinados, sushis, pratos quentes e bebidas.">
+  <title>Cardápio — KAI Sushi</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="global.css">
+  <link rel="stylesheet" href="produtos.css">
+  <script src="script.js" defer></script>
+</head>
+<body>
+
+  <!-- Faixa promocional superior -->
+  <div class="faixa-promocional">
+    <span>Uma pausa deliciosa</span>
+    <strong> Frete grátis acima de R$ 99</strong>
+    <span>— use o cupom <b>KAI10</b></span>
+  </div>
+
+  <!-- Cabeçalho principal -->
+  <header class="cabecalho">
+    <a class="marca" href="index.html" aria-label="KAI Sushi, página inicial">
+      <span class="marca-simbolo">海</span>
+      <span class="marca-texto">KAI<span>SUSHI</span></span>
+    </a>
+    <nav class="navegacao" id="navegacao-principal" aria-label="Navegação principal">
+      <a class="link-navegacao" href="index.html">Início</a>
+      <a class="link-navegacao ativo" href="produtos.html">Cardápio</a>
+      <a class="link-navegacao" href="pedidos.html">Meus pedidos</a>
+      <a class="link-navegacao" href="perfil.html">Meu perfil</a>
+      <div class="acoes-menu-movel">
+        <button data-abrir-acesso="entrar">Entrar</button>
+        <button data-abrir-acesso="cadastrar">Criar conta</button>
+      </div>
+    </nav>
+    <div class="acoes-cabecalho">
+      <button class="botao-icone botao-tema" id="alternar-tema" aria-label="Ativar modo escuro" title="Alternar tema"><span aria-hidden="true">☾</span></button>
+      <button class="botao-texto" data-abrir-acesso="entrar">Entrar</button>
+      <button class="botao-contorno" data-abrir-acesso="cadastrar">Criar conta</button>
+      <a class="botao-carrinho" href="carrinho.html" aria-label="Abrir carrinho">
+        <span aria-hidden="true">♧</span>
+        <span class="texto-carrinho">Sacola</span>
+        <span class="contador-carrinho" id="contador-carrinho">0</span>
+      </a>
+      <button class="botao-menu" id="alternar-menu" aria-label="Abrir menu" aria-expanded="false">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </header>
+
+  <main>
+    <div class="conteudo-largo">
+
+      <!-- Cabeçalho da página -->
+      <div class="cabecalho-pagina">
+        <div>
+          <span class="sobretitulo">PREPARADO NA HORA, COM TODO CUIDADO</span>
+          <h1>Nosso cardápio</h1>
+          <p>Encontre seu próximo favorito entre sabores clássicos e combinações da casa.</p>
+        </div>
+        <div class="busca-grande">
+          <span aria-hidden="true">⌕</span>
+          <input id="busca-produtos" type="search" maxlength="60" placeholder="Buscar pratos ou ingredientes..." aria-label="Buscar produtos">
+          <kbd>⌘ K</kbd>
+        </div>
+      </div>
+
+      <!-- Filtros -->
+      <div class="barra-filtros">
+        <div class="filtros-categorias">
+          <button class="filtro-produto selecionado" data-filtro="todos">Todos</button>
+          <button class="filtro-produto" data-filtro="combinados">Combinados</button>
+          <button class="filtro-produto" data-filtro="sushis">Sushis</button>
+          <button class="filtro-produto" data-filtro="quentes">Quentes</button>
+          <button class="filtro-produto" data-filtro="bebidas">Bebidas</button>
+        </div>
+        <label class="ordenacao">Ordenar por
+          <select id="ordenar-produtos" aria-label="Ordenar produtos">
+            <option value="destaques">Destaques</option>
+            <option value="menor-preco">Menor preço</option>
+            <option value="maior-preco">Maior preço</option>
+          </select>
+        </label>
+      </div>
+
+      <!-- Grade de produtos -->
+      <div class="grade-produtos" id="grade-produtos"></div>
+      <p class="mensagem-vazia" id="mensagem-vazia" hidden>Nenhum prato encontrado. Tente outra busca.</p>
+
+    </div>
+  </main>
+
+  <!-- Rodapé -->
+  <footer class="rodape">
+    <div class="conteudo-largo">
+      <div class="grade-rodape">
+        <div class="marca-rodape">
+          <a class="marca" href="index.html">
+            <span class="marca-simbolo">海</span>
+            <span class="marca-texto">KAI<span>SUSHI</span></span>
+          </a>
+          <p>Uma experiência japonesa feita para chegar até você.</p>
+        </div>
+        <div>
+          <b>Explore</b>
+          <a href="produtos.html">Cardápio</a>
+          <a href="pedidos.html">Meus pedidos</a>
+          <a href="perfil.html">Meu perfil</a>
+        </div>
+        <div>
+          <b>Atendimento</b>
+          <a href="mailto:ola@kaisushi.com.br">ola@kaisushi.com.br</a>
+          <span>Todos os dias, 11h–23h</span>
+          <span>São Paulo, SP</span>
+        </div>
+        <div class="novidades">
+          <b>Uma dose de novidade</b>
+          <p>Receba novidades e ofertas especiais.</p>
+          <form id="formulario-novidades">
+            <input type="email" maxlength="80" placeholder="Seu melhor e-mail" aria-label="Seu e-mail para novidades" required>
+            <button type="submit" aria-label="Inscrever e-mail">→</button>
+          </form>
+        </div>
+      </div>
+      <div class="base-rodape">
+        <span>© 2026 KAI Sushi. Feito com cuidado.</span>
+        <span>Privacidade &nbsp;·&nbsp; Termos de uso</span>
+        <a class="link-perfil" href="perfil.html">Acessar meu perfil ↗</a>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Modal de acesso -->
+  <div class="fundo-modal" id="fundo-modal" aria-hidden="true">
+    <section class="janela-modal" role="dialog" aria-modal="true" aria-labelledby="titulo-modal">
+      <button class="fechar-modal" id="fechar-modal" aria-label="Fechar janela">×</button>
+      <div class="cabecalho-modal">
+        <span class="marca-simbolo">海</span>
+        <span class="sobretitulo">BEM-VINDO À KAI</span>
+        <h2 id="titulo-modal">Que bom ter você aqui.</h2>
+        <p>Entre para continuar ou crie sua conta rapidinho.</p>
+      </div>
+      <div class="abas-modal">
+        <button class="aba-modal ativa" data-aba="entrar">Entrar</button>
+        <button class="aba-modal" data-aba="cadastrar">Criar conta</button>
+      </div>
+      <form id="formulario-entrar" class="formulario-modal ativo">
+        <label>E-mail<input type="email" name="email" maxlength="80" autocomplete="email" required placeholder="voce@email.com"></label>
+        <label>Senha<input type="password" name="senha" minlength="6" maxlength="30" autocomplete="current-password" required placeholder="Mínimo de 6 caracteres"></label>
+        <button class="botao-principal largura-total" type="submit">Entrar na minha conta <span>→</span></button>
+        <p class="nota-formulario">Este protótipo não envia dados para um servidor.</p>
+      </form>
+      <form id="formulario-cadastro" class="formulario-modal">
+        <label>Nome completo<input type="text" name="nome" maxlength="60" autocomplete="name" required placeholder="Como podemos te chamar?"></label>
+        <label>E-mail<input type="email" name="email" maxlength="80" autocomplete="email" required placeholder="voce@email.com"></label>
+        <div class="linha-formulario">
+          <label>CPF<input type="text" name="cpf" class="campo-cpf" inputmode="numeric" maxlength="14" required placeholder="000.000.000-00"></label>
+          <label>Celular<input type="tel" name="telefone" class="campo-telefone" inputmode="numeric" maxlength="15" required placeholder="(00) 00000-0000"></label>
+        </div>
+        <label>Senha<input type="password" name="senha" minlength="6" maxlength="30" autocomplete="new-password" required placeholder="Crie uma senha de 6 a 30 caracteres"></label>
+        <button class="botao-principal largura-total" type="submit">Criar minha conta <span>→</span></button>
+        <p class="nota-formulario">Seus dados ficam salvos somente neste navegador.</p>
+      </form>
+    </section>
+  </div>
+
+  <div class="aviso-flutuante" id="aviso-flutuante" role="status" aria-live="polite"></div>
+
+</body>
+</html>

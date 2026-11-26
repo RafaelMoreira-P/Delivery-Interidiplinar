@@ -1,0 +1,49 @@
+
+/* ============================================================
+   PERFIL.CSS — Estilos exclusivos da página de perfil
+   ============================================================ */
+
+   main { padding: 48px 0 90px; animation: aparecer .28s ease both; }
+
+   /* Cabeçalho da página */
+   .cabecalho-pagina { margin: 4px 0 27px; }
+   .cabecalho-pagina h1 { margin: 8px 0 8px; font-family: "Playfair Display", serif; font-size: 43px; font-weight: 600; letter-spacing: -.035em; }
+   .cabecalho-pagina p { margin: 0; color: var(--texto-suave); font-size: 12px; }
+   
+   /* Cartão de perfil */
+   .cartao-perfil { margin-bottom: 20px; padding: 17px; display: flex; align-items: center; gap: 13px; border: 1px solid var(--linha); border-radius: 12px; background: var(--superficie); }
+   .avatar-perfil { width: 48px; height: 48px; display: grid; place-items: center; border-radius: 50%; background: var(--verde-claro); color: var(--verde); font-family: "Playfair Display", serif; font-size: 20px; }
+   .texto-perfil { flex: 1; }
+   .texto-perfil b, .texto-perfil span { display: block; }
+   .texto-perfil b { font-family: "Playfair Display", serif; font-size: 15px; }
+   .texto-perfil span { margin-top: 3px; color: var(--texto-suave); font-size: 10px; }
+   
+   /* Formulário de perfil */
+   .formulario-perfil { padding: 22px; border: 1px solid var(--linha); border-radius: 12px; background: var(--superficie); }
+   .titulo-formulario { margin-bottom: 20px; display: flex; align-items: center; justify-content: space-between; gap: 15px; }
+   .titulo-formulario h2 { margin: 0; font-family: "Playfair Display", serif; font-size: 20px; }
+   .titulo-formulario span { color: var(--texto-suave); font-size: 9px; }
+   .grade-formulario { display: grid; grid-template-columns: 1fr 1fr; gap: 15px; }
+   .grade-formulario label { display: flex; flex-direction: column; gap: 6px; color: var(--texto); font-size: 10px; font-weight: 600; }
+   .grade-formulario input { width: 100%; height: 42px; padding: 0 12px; border: 1px solid var(--linha); border-radius: 8px; background: var(--fundo); color: var(--texto); font-size: 11px; }
+   .grade-formulario input::placeholder { color: var(--texto-suave); opacity: .75; }
+   .campo-largo { grid-column: 1 / -1; }
+   .rodape-formulario { margin-top: 18px; display: flex; align-items: center; justify-content: space-between; gap: 15px; }
+   .rodape-formulario > span { color: var(--texto-suave); font-size: 9px; }
+   
+   /* ============================================================
+      RESPONSIVO PERFIL
+      ============================================================ */
+   @media (max-width: 680px) {
+     main { padding: 28px 0 55px; }
+     .cabecalho-pagina h1 { font-size: 36px; }
+     .grade-formulario { grid-template-columns: 1fr; gap: 12px; }
+     .campo-largo { grid-column: auto; }
+     .formulario-perfil { padding: 16px; }
+     .titulo-formulario { align-items: flex-start; flex-direction: column; gap: 4px; }
+     .cartao-perfil { flex-wrap: wrap; }
+     .cartao-perfil > .botao-contorno { display: inline-flex; margin-left: auto; }
+     .rodape-formulario { align-items: stretch; flex-direction: column; }
+     .rodape-formulario .botao-principal { align-self: flex-start; }
+   }
+   

@@ -1,0 +1,33 @@
+
+/* ============================================================
+   PEDIDOS.CSS — Estilos exclusivos da página de pedidos
+   ============================================================ */
+
+   main { padding: 48px 0 90px; animation: aparecer .28s ease both; }
+
+   /* Cabeçalho da página */
+   .cabecalho-pagina { margin: 4px 0 27px; }
+   .cabecalho-pagina h1 { margin: 8px 0 8px; font-family: "Playfair Display", serif; font-size: 43px; font-weight: 600; letter-spacing: -.035em; }
+   .cabecalho-pagina p { margin: 0; color: var(--texto-suave); font-size: 12px; }
+   
+   /* Lista de pedidos */
+   .lista-pedidos { display: grid; gap: 13px; }
+   .cartao-pedido { padding: 18px 20px; display: grid; grid-template-columns: 1fr auto; gap: 8px 15px; border: 1px solid var(--linha); border-radius: 13px; background: var(--superficie); }
+   .informacoes-pedido { display: flex; align-items: center; gap: 12px; }
+   .icone-pedido { width: 42px; height: 42px; display: grid; place-items: center; border-radius: 12px; background: var(--verde-claro); font-size: 19px; }
+   .informacoes-pedido b, .informacoes-pedido small { display: block; }
+   .informacoes-pedido b { font-size: 12px; }
+   .informacoes-pedido small { margin-top: 3px; color: var(--texto-suave); font-size: 10px; }
+   .estado-pedido { align-self: center; padding: 6px 10px; border-radius: 999px; background: var(--verde-claro); color: var(--verde); font-size: 9px; font-weight: 700; }
+   .detalhes-pedido { grid-column: 1 / -1; display: flex; align-items: center; justify-content: space-between; padding-top: 10px; border-top: 1px solid var(--linha); color: var(--texto-suave); font-size: 10px; }
+   .detalhes-pedido b { color: var(--texto); }
+   .botao-repetir { padding: 7px 11px; border: 1px solid var(--linha); border-radius: 999px; background: transparent; color: var(--texto); font-size: 9px; font-weight: 700; }
+   
+   /* ============================================================
+      RESPONSIVO PEDIDOS
+      ============================================================ */
+   @media (max-width: 680px) {
+     main { padding: 28px 0 55px; }
+     .cabecalho-pagina h1 { font-size: 36px; }
+   }
+   
